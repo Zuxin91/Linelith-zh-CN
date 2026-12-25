@@ -1,0 +1,52 @@
+{
+  "language": "zh_CN",
+  "game": "Linelith",
+  "font": "ZCOOLKuaiLe-Regular.ttf",
+  "menu_literals": {
+    "Resume": "继续游戏",
+    "Settings": "设置",
+    "Credits": "制作人员",
+    "Save file ": "存档 ",
+    " - Empty": " - 空",
+    "Delete": "删除",
+    "Quit": "退出游戏",
+    "Fullscreen": "全屏",
+    "Vsync": "垂直同步",
+    "Lessen visual effects": "减少视觉效果",
+    "Walking speed": "行走速度",
+    "Master volume": "主音量",
+    "Music volume": "音乐音量",
+    "Ambiance volume": "环境音量",
+    "SFX volume": "音效音量",
+    "Back": "返回",
+    "Patrick Traynor website": "Patrick Traynor 的网站",
+    "Brendan Julian website": "Brendan Julian 的网站",
+    "Buy soundtrack": "购买原声音乐",
+    "CosmOS 9 website": "CosmOS 9 网站",
+    "Are you sure?": "确定要删除吗？",
+    "Are you really sure?": "真的确定吗？",
+    "Reset achievements (debug)": "重置成就（调试）",
+    "Slow": "慢速",
+    "Normal": "正常",
+    "a game by Patrick Traynor": "游戏制作：Patrick Traynor",
+    "with sound design and music by Brendan Julian": "声音设计与音乐：Brendan Julian",
+    "part of the CosmOS 9 bundle": "收录于 CosmOS 9 合辑",
+    "Playtesting:": "测试人员：",
+    "Made in Godot": "使用 Godot 引擎制作",
+    "Font: Bombardier by Apostrophic Laboratories": "原版字体：Bombardier（Apostrophic Laboratories）"
+  },
+  "world_literals": {
+    "Congratulations! Thank you for playing! :)": "恭喜通关！感谢游玩！ :)"
+  },
+  "ui_tokens": {
+    "on": "开启",
+    "off": "关闭",
+    "slow": "慢速",
+    "normal": "正常",
+    "colon": "："
+  },
+  "font_credit_extra": "中文字体：站酷快乐体（ZCOOL KuaiLe）",
+  "font_path": "res://font/ZCOOLKuaiLe-Regular.ttf",
+  "latin_font_preserved": "res://font/BOMBARD_.ttf",
+  "note": "Latin credit names and WASD keep the original BOMBARD_ typeface because ZCOOL KuaiLe Latin glyphs are wider"
+}

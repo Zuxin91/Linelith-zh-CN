@@ -1,0 +1,18 @@
+* text=auto
+
+# Keep repository metadata, source, docs, and build scripts LF on Windows too.
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.gd text eol=lf
+*.tres text eol=lf
+
+# Binary localization assets and screenshots.
+*.gdc binary
+*.ttf binary
+*.png binary
+*.pck binary
+*.zip binary

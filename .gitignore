@@ -1,0 +1,25 @@
+# Local builds and release packages (never commit the game or a full PCK)
+*.pck
+*.zip
+*.7z
+*.rar
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Tooling and editor scratch files
+.build-test/
+build/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

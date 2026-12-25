@@ -1,0 +1,73 @@
+Linelith 简体中文汉化 · 真实导出可执行文件端到端自检验证记录
+========================================================================
+记录时间: 2026-12-25 13:05:47
+游戏引擎: Godot 3.4.4.stable.official.419e713a2
+测试对象: 隔离的 Linelith.exe 副本 + 与最终资源包相同的汉化内容、额外启用 QAProbe 自检入口
+测试用户目录: 工作区内重定向的隔离目录（custom_user_dir_name=LinelithLocalizationTest）
+视口: 2048x1152；实际窗口: 1024x576（游戏原生拉伸模式）
+
+一、最终结果
+QA_RESULT passed=34 failed=0
+最终日志未出现 SCRIPT ERROR / Parse Error；34 项断言全部通过。
+
+二、本次真实导出版自动断言全文
+QA_PASS QA output directory
+QA_PASS main scene exists
+QA_PASS all 132 puzzles loaded
+QA_PASS game starts in menu state
+QA_INITIAL_OPTIONS [设置, 制作人员, 存档 1 - 空, 存档 2 - 空, 存档 3 - 空, 退出游戏]
+QA_PASS menu option 设置 is present
+QA_PASS menu option 制作人员 is present
+QA_PASS menu option 退出游戏 is present
+QA_PASS no untranslated pause-menu labels
+QA_PASS clicking 设置 opens the Settings screen
+QA_PASS clicking 返回 exits Settings
+QA_PASS clicking 制作人员 opens Credits
+QA_PASS clicking 返回 exits Credits
+QA_PASS Settings reopens for option toggles
+QA_PASS clicking 行走速度 toggles walking speed
+QA_PASS clicking 行走速度 again restores walking speed
+QA_PASS clicking master + raises master volume
+QA_PASS clicking master - restores master volume
+QA_PASS clicking 返回 after option tests exits Settings
+QA_PASS screenshot actual_settings saved (err=0)
+QA_CAPTURE actual_settings 2048x1152
+QA_PASS translated settings rows populated
+QA_PASS screenshot actual_settings_toggled saved (err=0)
+QA_CAPTURE actual_settings_toggled 2048x1152
+QA_PASS screenshot actual_credits saved (err=0)
+QA_CAPTURE actual_credits 2048x1152
+QA_PASS translated credits/back options populated
+QA_PASS fixture save1 writable
+QA_PASS screenshot actual_pause_saves saved (err=0)
+QA_CAPTURE actual_pause_saves 2048x1152
+QA_PASS translated 删除 action exists for a non-empty slot
+QA_PASS screenshot actual_delete_confirm_1 saved (err=0)
+QA_CAPTURE actual_delete_confirm_1 2048x1152
+QA_PASS screenshot actual_delete_confirm_2 saved (err=0)
+QA_CAPTURE actual_delete_confirm_2 2048x1152
+QA_PASS screenshot actual_gameplay_hint saved (err=0)
+QA_CAPTURE actual_gameplay_hint 2048x1152
+QA_PASS screenshot actual_gameplay_complete saved (err=0)
+QA_CAPTURE actual_gameplay_complete 2048x1152
+QA_PASS Chinese dynamic font instantiated in game
+QA_PASS Chinese font has 恭 glyph
+QA_PASS Chinese font has 游 glyph
+QA_PASS original Latin font retained for names/keys
+QA_RESULT passed=34 failed=0
+
+三、环境提示（非汉化错误）
+- DirectInput 初始化提示：测试环境未接手柄。
+- Steam API 初始化提示：QA 副本由命令行直接运行，没有经 Steam 客户端启动；正式游戏请继续从 Steam 启动。
+
+四、资源与存档 SHA-256
+当前 Linelith.pck (汉化): ac9bea2a3977462342a0c9721a11c6f05daaace7f002a1fc45955ee5bad76354
+原版备份:           5dba6ee8c0729ceec34ddf760eeadb907d49d50b9062acbeb12104f3929473c5
+可重装汉化副本:     ac9bea2a3977462342a0c9721a11c6f05daaace7f002a1fc45955ee5bad76354
+你的原版存档 save1.txt: a7f691da7d29f00d1d576e2333050658d359353e1da73774ba736f2e78671540（与汉化前一致）
+你的原版存档 prefs.txt: bd1341e1363144094065fceeb02ef1b577072c10d4fc55b4cf84a7e820867c51（与汉化前一致）
+
+五、验证范围与边界
+- 已确认 132 个关卡数据加载，原版菜单、设置、制作人员、存档列表、删除确认、游戏内提示和通关画面均能由真实导出版正确渲染。
+- 已用合成引擎鼠标事件验证：设置/制作人员/返回导航、行走速度切换、主音量 +/- 调节；设置类资源包文字比较分支与中文显示匹配。
+- 未做完整 132 关自动通关；未使用实体鼠标手动游玩；未改动原版可执行文件、DLL、关卡数据、音频或原版存档。

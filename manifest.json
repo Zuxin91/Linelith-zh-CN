@@ -1,0 +1,30 @@
+{
+  "name": "Linelith 简体中文汉化",
+  "version": "1.0.0",
+  "game": "Linelith",
+  "engine": "3.4.4",
+  "pck_format": 1,
+  "original_pck": {
+    "size": 19229488,
+    "sha256": "5dba6ee8c0729ceec34ddf760eeadb907d49d50b9062acbeb12104f3929473c5"
+  },
+  "patched_pck": {
+    "size": 20749200,
+    "sha256": "ac9bea2a3977462342a0c9721a11c6f05daaace7f002a1fc45955ee5bad76354"
+  },
+  "modified_resources": [
+    "res://code/menu.gdc",
+    "res://code/world.gdc",
+    "res://font/main_font_dynamicfont.tres"
+  ],
+  "added_resources": [
+    "res://font/OFL-ZCOOLKuaiLe.txt",
+    "res://font/ZCOOLKuaiLe-Regular.ttf"
+  ],
+  "unchanged_original_resources": 140,
+  "font": {
+    "name": "ZCOOL KuaiLe",
+    "license": "SIL Open Font License 1.1",
+    "license_file": "licenses/OFL-ZCOOLKuaiLe.txt"
+  }
+}
